@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LedgerInk</string>
+    <string name="notification_listener_service_label">LedgerInk Expense Capture</string>
+    <string name="privacy_zero_network_badge">100% Offline • Zero Network Access</string>
+    <string name="onboarding_title">Automated Ledger, Strict On-Device Privacy</string>
+    <string name="onboarding_subtitle">LedgerInk captures your UPI and bank spending in real time without ever connecting to the internet or reading personal messages.</string>
+    <string name="onboarding_grant_btn">Grant Notification Access</string>
+    <string name="onboarding_skip_btn">Skip &amp; Use Manual / Simulator Mode</string>
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_ledger">Ledger</string>
+    <string name="nav_budgets">Budgets</string>
+    <string name="nav_simulator">Simulator</string>
+    <string name="nav_settings">Settings</string>
+</resources>
